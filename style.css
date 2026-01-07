@@ -1,0 +1,23 @@
+.container {
+  margin: 30px auto;
+  max-width: 320px;
+}
+
+.image-row img {
+  width: 100%;
+  height: auto;
+  cursor: pointer;
+
+  border-radius: 12px;
+  box-shadow: 0 10px 20px rgba(235, 4, 4, 0.2);
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.image-row img:hover {
+  transform: scale(1.02);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+}
+
+.image-row img:active {
+  transform: scale(0.98);
+}
